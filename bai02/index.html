@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang = "vi">
+    <head>
+        <meta charset = "UTF-8">
+        <title> Bài 02 </title>
+    </head>
+    <body>
+
+        
+
+        <form class = "form_1">
+            <fieldset>
+                <legend> Thông tin cá nhân </legend>
+                <label for = "ip_name"> Họ tên : </label>
+
+                <input id = "ip_name">
+                <label> Giới tính : </label>
+                <select id = "sl">
+                    <option value = ""> Chọn giới tính</option>
+                    <option value = "Nam"> Nam </option>
+                    <option value = "Nữ"> Nữ </option>
+                </select>
+                <br>
+
+                <label> 
+                    Sở thích
+                </label>
+                <br>
+                <label>
+                    <input type = "checkbox"> Game
+                </label>
+                <label>
+                    <input type = "checkbox"> Karaoke
+                </label>
+                <label>
+                    <input type = "checkbox"> Cờ vua
+                </label>
+
+                 <label>
+                    <input type = "checkbox"> Khác
+                </label>
+            </fieldset>
+        </form>
+        <br> <br>
+
+        <form class = "form_2">
+            <fieldset>
+                <legend> Hộ khẩu thường trú </legend>
+                <input list = "hk" placeholder = "Nhập hộ khẩu">
+                <datalist id = "hk">
+                    <option value = "Tiền Giang">
+                    <option value = "An Giang">
+                    <option value = "Kiên Giang">
+                    </option>
+                </datalist>
+            </fieldset>
+        </form>
+
+        <br>
+        <br>
+        <form>
+            <fieldset>
+                <legend> Dàn nút bấm </legend>
+                <button type = "button"> Kiểm tra hộ khẩu </button>
+            </fieldset>
+        </form>
+    </body>
+</html>
